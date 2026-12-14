@@ -1,0 +1,11 @@
+name: Soldiers
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  asker:
+    description: Spawn soldiers of a team.
+    usage: /asker spawn <cheri|dusman> [count]
+  silah:
+    description: Get gunpowder weapons and armor.
+    usage: /silah <tufek|top|zirh>
